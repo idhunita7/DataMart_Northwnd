@@ -1,0 +1,1084 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="1/2/2026 2:51:26 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-O5KCUQI"
+  DTS:CreatorName="DESKTOP-O5KCUQI\javie"
+  DTS:DTSID="{F412366A-CA89-4510-BBEC-5EE00031A1F3}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1010.2"
+  DTS:LocaleID="3082"
+  DTS:ObjectName="StageCategoria"
+  DTS:PackageType="5"
+  DTS:VersionBuild="4"
+  DTS:VersionGUID="{B2EF1CB2-E0A7-4D79-B133-384879614ED9}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[.sa]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{CB037B48-2020-4BAA-93FF-9DE6F06B8C05}"
+      DTS:ObjectName=".sa">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="User ID=sa;Initial Catalog=LOAD_NORTHWND;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package1-{CB037B48-2020-4BAA-93FF-9DE6F06B8C05}.sa;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAZEHPk2pjqEKk1ZTburQLqgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAkluuYflG9SHYGy6S7pS8nFcOV+GLlmBeh8/UWAmQaDQAAAAAOgAAAAAIAACAAAACiaVZS3+/f2YR4hjuQLbRPTXwH6uROvok1al6RB1H96SAAAAChbcYC3YB7LXxB24tU1323eziYwkppfFNEfoC2WtLzcUAAAAABP3fFaaCHLiyv0eaRaN+GvCZmydyF4z81mamvtby/3/rmw4kYxtbwZCGqTUrix/xVH2iq7rahKad0/2omhF2H</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[.sa 1]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{93978DE6-7FD6-4D72-BEEA-D12D2C0FE156}"
+      DTS:ObjectName=".sa 1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="User ID=sa;Initial Catalog=LOAD_NORTHWND;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package1-{93978DE6-7FD6-4D72-BEEA-D12D2C0FE156}.sa 1;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAZEHPk2pjqEKk1ZTburQLqgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAC3eW82qVa2fauMeGIyFVno6Jy2bnXrhs3fXy02bY73uQAAAAAOgAAAAAIAACAAAADOZjunRaQpWgZ8+SuNm2WyMv9UBNMADuaqNvtIfpLghyAAAABLS/R/JwXeINdlJfkze2j3o8XN5S75BglHYtycd3D0H0AAAAAcM4Pd973z0DROgYGqpSLGvAE4iC2AbF7j+xCBYC0JCGH1LffbezJSDPxtWkPBzoogpQHPU9SWtiPjartUOL5n</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[.sa 2]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{43291C6B-4B17-497A-B178-03F3BD21A690}"
+      DTS:ObjectName=".sa 2">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="User ID=sa;Initial Catalog=LOAD_NORTHWND;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package1-{43291C6B-4B17-497A-B178-03F3BD21A690}.sa 2;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAZEHPk2pjqEKk1ZTburQLqgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAADnBsAcbU7lWTdMK13wlYmBqVjTjYvAkKI+FTjOg78PfwAAAAAOgAAAAAIAACAAAACXTefrguuyjKz/ihiECZGWpAXgb5Majxd8TIaXb8s42CAAAADGVC4PbyCESePBejBvXmueOqbJswegXq1+fwFvGV+7akAAAADkaiDpenhLJwpxH8Ykik6OxPnWJsKkT4xUH+JQZYq8Bogyv7m0TCNiL2XQmOonB0fdZMGr24HAwMYg1a9HSqJY</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[DESKTOP-O5KCUQI.NORTHWND_METADATA.sa]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{3020DBE9-3BB4-4ECC-92BB-DFDD1A326B07}"
+      DTS:ObjectName="DESKTOP-O5KCUQI.NORTHWND_METADATA.sa">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=DESKTOP-O5KCUQI;User ID=sa;Initial Catalog=NORTHWND_METADATA;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Package1-{3020DBE9-3BB4-4ECC-92BB-DFDD1A326B07}DESKTOP-O5KCUQI.NORTHWND_METADATA.sa;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAZEHPk2pjqEKk1ZTburQLqgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAADrW80F0pH856ZnYljTkvsRvnGcnroa6NJEglnvvpY8UwAAAAAOgAAAAAIAACAAAAAnxNJHbCT3AUo/Bg0CBl6/e2AZXEOveW36th63dkUiiiAAAABBzGw8WyflxRmERoGuTX64jsnhEOaTExereZ+FiBmS8EAAAADjmrk/LayQJzxCiBy+MrWIBglUbQhRq+Z7v66p3hqishOjVLcmgmbp7qLpb7yTLpEuIkII9hQTnCUg1ej984Lz</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[DESKTOP-O5KCUQI.STAGE_NORTHWND.sa]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{47083599-BD4C-4B94-902A-BEF50E4EEF77}"
+      DTS:ObjectName="DESKTOP-O5KCUQI.STAGE_NORTHWND.sa">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=DESKTOP-O5KCUQI;User ID=sa;Initial Catalog=STAGE_NORTHWND;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Package1-{47083599-BD4C-4B94-902A-BEF50E4EEF77}DESKTOP-O5KCUQI.STAGE_NORTHWND.sa;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAZEHPk2pjqEKk1ZTburQLqgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAD1aqenbItYCPCuVlp4sBhvf4Y/oJbHgDm9OGQQGF4c1AAAAAAOgAAAAAIAACAAAAA9FkkUCdkqDJjT3LKwaczx41IyKzjaYFhJpE60YEsj1SAAAADN+M4yB5KweXvkJyJf7ljp9TXATMvkFPodiEwwKqhh1kAAAABZotUumONvqbWNtQ546AjVdJpHzDfS5GhWgEPORkc5jOd4s/hOzOtSP+4JVlzRAWjFhR78RLg2VDo2QBWvbXd9</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{3C158BFF-E4B4-4A56-AF1C-CA4196C5BCA0}"
+      DTS:IncludeInDebugDump="6789"
+      DTS:Namespace="User"
+      DTS:ObjectName="ETLCountRows">
+      <DTS:VariableValue
+        DTS:DataType="3">0</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{F61CD3E2-2626-4F9E-AB0B-B9C73E15FA8E}"
+      DTS:IncludeInDebugDump="6789"
+      DTS:Namespace="User"
+      DTS:ObjectName="ETLExecution">
+      <DTS:VariableValue
+        DTS:DataType="3">0</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{0E403D39-7621-4EAE-BE08-941D33F5FF7E}"
+      DTS:IncludeInDebugDump="6789"
+      DTS:Namespace="User"
+      DTS:ObjectName="ETLExecution_Ultimo">
+      <DTS:VariableValue
+        DTS:DataType="3">0</DTS:VariableValue>
+    </DTS:Variable>
+  </DTS:Variables>
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\DF STAGE CATEGORIA"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Tarea Flujo de datos"
+      DTS:DTSID="{F48871E5-23A0-4421-B7CA-B02A969370E6}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DF STAGE CATEGORIA"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:EventHandlers>
+        <DTS:EventHandler
+          DTS:refId="Package\DF STAGE CATEGORIA.EventHandlers[OnPostExecute]"
+          DTS:CreationName="OnPostExecute"
+          DTS:DTSID="{A4521509-EA73-4223-A42F-2B2EF468869A}"
+          DTS:EventID="0"
+          DTS:EventName="OnPostExecute"
+          DTS:LocaleID="-1">
+          <DTS:Variables>
+            <DTS:Variable
+              DTS:CreationName=""
+              DTS:Description="La propiedad de propagación del evento"
+              DTS:DTSID="{3695D8A4-DBA1-4954-9F44-E907DBED9EA3}"
+              DTS:IncludeInDebugDump="6789"
+              DTS:Namespace="System"
+              DTS:ObjectName="Propagate">
+              <DTS:VariableValue
+                DTS:DataType="11">-1</DTS:VariableValue>
+            </DTS:Variable>
+          </DTS:Variables>
+          <DTS:Executables>
+            <DTS:Executable
+              DTS:refId="Package\DF STAGE CATEGORIA.EventHandlers[OnPostExecute]\ACTUALIZAR ETLCOUNTROW NORTHWND_METADATA"
+              DTS:CreationName="Microsoft.ExecuteSQLTask"
+              DTS:Description="Tarea Ejecutar SQL"
+              DTS:DTSID="{2683F886-4E20-4730-A127-920BCAE7F828}"
+              DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+              DTS:LocaleID="-1"
+              DTS:ObjectName="ACTUALIZAR ETLCOUNTROW NORTHWND_METADATA"
+              DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+              <DTS:Variables />
+              <DTS:ObjectData>
+                <SQLTask:SqlTaskData
+                  SQLTask:Connection="{3020DBE9-3BB4-4ECC-92BB-DFDD1A326B07}"
+                  SQLTask:SqlStatementSource="UPDATE ETLExecution&#xA;SET ETLCountRows = ?&#xA;WHERE ID = ?" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+                  <SQLTask:ParameterBinding
+                    SQLTask:ParameterName="0"
+                    SQLTask:DtsVariableName="User::ETLCountRows"
+                    SQLTask:ParameterDirection="Input"
+                    SQLTask:DataType="3"
+                    SQLTask:ParameterSize="-1" />
+                  <SQLTask:ParameterBinding
+                    SQLTask:ParameterName="1"
+                    SQLTask:DtsVariableName="User::ETLExecution"
+                    SQLTask:ParameterDirection="Input"
+                    SQLTask:DataType="3"
+                    SQLTask:ParameterSize="-1" />
+                </SQLTask:SqlTaskData>
+              </DTS:ObjectData>
+            </DTS:Executable>
+          </DTS:Executables>
+        </DTS:EventHandler>
+        <DTS:EventHandler
+          DTS:refId="Package\DF STAGE CATEGORIA.EventHandlers[OnPreExecute]"
+          DTS:CreationName="OnPreExecute"
+          DTS:DTSID="{B7F5CC49-AF79-4172-960C-B499A7D0D6DF}"
+          DTS:EventID="0"
+          DTS:EventName="OnPreExecute"
+          DTS:LocaleID="-1">
+          <DTS:Variables>
+            <DTS:Variable
+              DTS:CreationName=""
+              DTS:Description="La propiedad de propagación del evento"
+              DTS:DTSID="{700E7F34-B4E8-48D6-A5D1-DA7AE2A73ADC}"
+              DTS:IncludeInDebugDump="6789"
+              DTS:Namespace="System"
+              DTS:ObjectName="Propagate">
+              <DTS:VariableValue
+                DTS:DataType="11">-1</DTS:VariableValue>
+            </DTS:Variable>
+          </DTS:Variables>
+          <DTS:Executables>
+            <DTS:Executable
+              DTS:refId="Package\DF STAGE CATEGORIA.EventHandlers[OnPreExecute]\INSERTAR REGISTROS EN NRORTHWND_METADATA"
+              DTS:CreationName="Microsoft.ExecuteSQLTask"
+              DTS:Description="Tarea Ejecutar SQL"
+              DTS:DTSID="{EA6E4F83-EB0B-4C97-B8CE-0FBE43F8B87B}"
+              DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+              DTS:LocaleID="-1"
+              DTS:ObjectName="INSERTAR REGISTROS EN NRORTHWND_METADATA"
+              DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+              <DTS:Variables />
+              <DTS:ObjectData>
+                <SQLTask:SqlTaskData
+                  SQLTask:Connection="{3020DBE9-3BB4-4ECC-92BB-DFDD1A326B07}"
+                  SQLTask:SqlStatementSource="INSERT INTO ETLExecution(UserName, MachineName, PackageName,ETLLoad)&#xA;   VALUES(?,?,?,GETDATE())" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+                  <SQLTask:ParameterBinding
+                    SQLTask:ParameterName="0"
+                    SQLTask:DtsVariableName="System::UserName"
+                    SQLTask:ParameterDirection="Input"
+                    SQLTask:DataType="130"
+                    SQLTask:ParameterSize="-1" />
+                  <SQLTask:ParameterBinding
+                    SQLTask:ParameterName="1"
+                    SQLTask:DtsVariableName="System::MachineName"
+                    SQLTask:ParameterDirection="Input"
+                    SQLTask:DataType="130"
+                    SQLTask:ParameterSize="-1" />
+                  <SQLTask:ParameterBinding
+                    SQLTask:ParameterName="2"
+                    SQLTask:DtsVariableName="System::PackageName"
+                    SQLTask:ParameterDirection="Input"
+                    SQLTask:DataType="130"
+                    SQLTask:ParameterSize="-1" />
+                </SQLTask:SqlTaskData>
+              </DTS:ObjectData>
+            </DTS:Executable>
+            <DTS:Executable
+              DTS:refId="Package\DF STAGE CATEGORIA.EventHandlers[OnPreExecute]\OBTENER ID"
+              DTS:CreationName="Microsoft.ExecuteSQLTask"
+              DTS:Description="Tarea Ejecutar SQL"
+              DTS:DTSID="{478A6074-6223-426E-BBEE-1174EFA5EE36}"
+              DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+              DTS:LocaleID="-1"
+              DTS:ObjectName="OBTENER ID"
+              DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+              <DTS:Variables />
+              <DTS:ObjectData>
+                <SQLTask:SqlTaskData
+                  SQLTask:Connection="{3020DBE9-3BB4-4ECC-92BB-DFDD1A326B07}"
+                  SQLTask:SqlStatementSource="SELECT TOP(1) ID FROM ETLExecution&#xA;WHERE PackageName=?&#xA;ORDER BY ID Desc"
+                  SQLTask:ResultType="ResultSetType_SingleRow" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+                  <SQLTask:ResultBinding
+                    SQLTask:ResultName="0"
+                    SQLTask:DtsVariableName="User::ETLExecution" />
+                  <SQLTask:ParameterBinding
+                    SQLTask:ParameterName="0"
+                    SQLTask:DtsVariableName="System::PackageName"
+                    SQLTask:ParameterDirection="Input"
+                    SQLTask:DataType="130"
+                    SQLTask:ParameterSize="-1" />
+                </SQLTask:SqlTaskData>
+              </DTS:ObjectData>
+            </DTS:Executable>
+          </DTS:Executables>
+          <DTS:PrecedenceConstraints>
+            <DTS:PrecedenceConstraint
+              DTS:refId="Package\DF STAGE CATEGORIA.EventHandlers[OnPreExecute].PrecedenceConstraints[Restricción]"
+              DTS:CreationName=""
+              DTS:DTSID="{6B509CFE-C1F2-43DE-9B9B-9A8AC3799FCF}"
+              DTS:From="Package\DF STAGE CATEGORIA.EventHandlers[OnPreExecute]\INSERTAR REGISTROS EN NRORTHWND_METADATA"
+              DTS:LogicalAnd="True"
+              DTS:ObjectName="Restricción"
+              DTS:To="Package\DF STAGE CATEGORIA.EventHandlers[OnPreExecute]\OBTENER ID" />
+          </DTS:PrecedenceConstraints>
+        </DTS:EventHandler>
+      </DTS:EventHandlers>
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Columna derivada;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Todos los derechos reservados; http://www.microsoft.com/sql/support;0"
+              description="Crea nuevos valores de columna aplicando expresiones a las columnas de entrada de la transformación. Crea nuevas columnas o sobrescribe las columnas existentes. Por ejemplo, se concatenan los valores de las columnas 'nombre' y 'apellidos' para crear una columna 'nombre completo'."
+              name="AGREGAR COLUMNAS"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Inputs[Entrada de columna derivada]"
+                  description="Entrada en la transformación Columna derivada"
+                  name="Entrada de columna derivada">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Outputs[Salida de columna derivada]"
+                  description="Salida predeterminada de la transformación Columna derivada"
+                  exclusionGroup="1"
+                  name="Salida de columna derivada"
+                  synchronousInputId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Inputs[Entrada de columna derivada]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Outputs[Salida de columna derivada].Columns[ETLLoad]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Cálculo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Outputs[Salida de columna derivada].Columns[ETLLoad]"
+                      name="ETLLoad"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expresión de columna derivada"
+                          name="Expression">[GETDATE]()</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expresión descriptiva de columna derivada"
+                          expressionType="Notify"
+                          name="FriendlyExpression">GETDATE()</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Outputs[Salida de columna derivada].Columns[ETLExecution]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Cálculo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Outputs[Salida de columna derivada].Columns[ETLExecution]"
+                      name="ETLExecution"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expresión de columna derivada"
+                          name="Expression">@[User::ETLExecution]</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expresión descriptiva de columna derivada"
+                          expressionType="Notify"
+                          name="FriendlyExpression">@[User::ETLExecution]</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Outputs[Salida de error de columna derivada]"
+                  description="Salida de error de la transformación Columna derivada"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Salida de error de columna derivada"
+                  synchronousInputId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Inputs[Entrada de columna derivada]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Outputs[Salida de error de columna derivada].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Outputs[Salida de error de columna derivada].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Outputs[Salida de error de columna derivada].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Outputs[Salida de error de columna derivada].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF STAGE CATEGORIA\CONTAR CANTIDAD DE FILAS"
+              componentClassID="Microsoft.RowCount"
+              contactInfo="Recuento de filas;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Todos los derechos reservados; http://www.microsoft.com/sql/support;0"
+              description="Cuenta las filas a medida que pasan por un flujo de datos. Por ejemplo, se usa el número de filas procesadas para determinar si deben o no realizarse operaciones de limpieza o actualizar el texto de un mensaje de correo electrónico para comunicar el estado de procesamiento."
+              name="CONTAR CANTIDAD DE FILAS">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Especifica la variable que contiene el recuento de filas."
+                  name="VariableName">User::ETLCountRows</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\DF STAGE CATEGORIA\CONTAR CANTIDAD DE FILAS.Inputs[Entrada de Recuento de filas 1]"
+                  hasSideEffects="true"
+                  name="Entrada de Recuento de filas 1">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF STAGE CATEGORIA\CONTAR CANTIDAD DE FILAS.Outputs[Salida de Recuento de filas 1]"
+                  name="Salida de Recuento de filas 1"
+                  synchronousInputId="Package\DF STAGE CATEGORIA\CONTAR CANTIDAD DE FILAS.Inputs[Entrada de Recuento de filas 1]">
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="Origen de OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Todos los derechos reservados; http://www.microsoft.com/sql/support;7"
+              description="Origen de OLE DB"
+              name="LOAD NRORTHWND CATEGORIA"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Número de segundos antes de que se agote el tiempo de espera de un comando. Un valor de 0 indica un tiempo de espera infinito."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Especifica el nombre del objeto de base de datos usado para abrir un conjunto de filas."
+                  name="OpenRowset"></property>
+                <property
+                  dataType="System.String"
+                  description="Especifica la variable que contiene el nombre del objeto de base de datos usado para abrir un conjunto de filas."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Comando SQL para ejecutar."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT [CategoryID]
+      ,CAST([CategoryName] AS VARCHAR(15)) AS CategoryName
+FROM [Load_Northwnd].[dbo].[Categories]
+WHERE ETLExecution = ?</property>
+                <property
+                  dataType="System.String"
+                  description="Variable que contiene el comando SQL para ejecutar."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Especifica la página de códigos de columna para utilizar cuando la información de página de códigos no está disponible en el origen de datos."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Fuerza el uso del valor de la propiedad DefaultCodePage al describir datos de caracteres."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Especifica el modo utilizado para obtener acceso a la base de datos."
+                  name="AccessMode"
+                  typeConverter="AccessMode">2</property>
+                <property
+                  dataType="System.String"
+                  description="Asignaciones entre los parámetros del comando SQL y las variables."
+                  name="ParameterMapping">"Parámetro0:Input",{0E403D39-7621-4EAE-BE08-941D33F5FF7E};</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[.sa]"
+                  connectionManagerRefId="Package.ConnectionManagers[.sa]"
+                  description="La conexión de tiempo de ejecución OLE DB usada para obtener acceso a la base de datos."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de origen de OLE DB]"
+                  name="Salida de origen de OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de origen de OLE DB].Columns[CategoryID]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de origen de OLE DB].ExternalColumns[CategoryID]"
+                      lineageId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de origen de OLE DB].Columns[CategoryID]"
+                      name="CategoryID"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de origen de OLE DB].Columns[CategoryName]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de origen de OLE DB].ExternalColumns[CategoryName]"
+                      length="15"
+                      lineageId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de origen de OLE DB].Columns[CategoryName]"
+                      name="CategoryName"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de origen de OLE DB].ExternalColumns[CategoryID]"
+                      dataType="i4"
+                      name="CategoryID" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de origen de OLE DB].ExternalColumns[CategoryName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="15"
+                      name="CategoryName" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de error de origen de OLE DB]"
+                  isErrorOut="true"
+                  name="Salida de error de origen de OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de error de origen de OLE DB].Columns[CategoryID]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de error de origen de OLE DB].Columns[CategoryID]"
+                      name="CategoryID" />
+                    <outputColumn
+                      refId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de error de origen de OLE DB].Columns[CategoryName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="15"
+                      lineageId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de error de origen de OLE DB].Columns[CategoryName]"
+                      name="CategoryName" />
+                    <outputColumn
+                      refId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de error de origen de OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de error de origen de OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de error de origen de OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de error de origen de OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="Destino de OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Todos los derechos reservados; http://www.microsoft.com/sql/support;4"
+              description="Destino de OLE DB"
+              name="STAGE NORTHWND_ CATEGORIA"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Número de segundos antes de que se agote el tiempo de espera de un comando. Un valor de 0 indica un tiempo de espera infinito."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Especifica el nombre del objeto de base de datos usado para abrir un conjunto de filas."
+                  name="OpenRowset">[dbo].[Stage_Categoria]</property>
+                <property
+                  dataType="System.String"
+                  description="Especifica la variable que contiene el nombre del objeto de base de datos usado para abrir un conjunto de filas."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Comando SQL para ejecutar."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Especifica la página de códigos de columna para utilizar cuando la información de página de códigos no está disponible en el origen de datos."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Fuerza el uso del valor de la propiedad DefaultCodePage al describir datos de caracteres."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Especifica el modo utilizado para obtener acceso a la base de datos."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indica si los valores proporcionados para columnas de identidad se van a copiar al destino. Si es False, los valores de las columnas de identidad se generan automáticamente en el destino. Solo se aplica si está activada la carga rápida."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indica si las columnas que contienen NULL tendrán NULL insertado en el destino. Si es False, las columnas que contienen NULL tendrán sus valores predeterminados insertados en el destino. Solo se aplica si está activada la carga rápida."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Especifica opciones para usar con la carga rápida. Solo se aplica si está activada la carga rápida."
+                  name="FastLoadOptions"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Especifica cuándo se emiten confirmaciones durante la inserción de datos. El valor 0 especifica que se emitirá una confirmación al final de la inserción de datos. Solo se aplica si está activada la carga rápida."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[DESKTOP-O5KCUQI.STAGE_NORTHWND.sa]"
+                  connectionManagerRefId="Package.ConnectionManagers[DESKTOP-O5KCUQI.STAGE_NORTHWND.sa]"
+                  description="La conexión de tiempo de ejecución OLE DB usada para obtener acceso a la base de datos."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Inputs[Entrada de destino de OLE DB]"
+                  errorOrTruncationOperation="Insertar"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="Entrada de destino de OLE DB">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Inputs[Entrada de destino de OLE DB].Columns[ETLLoad]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="ETLLoad"
+                      externalMetadataColumnId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Inputs[Entrada de destino de OLE DB].ExternalColumns[ETLLoad]"
+                      lineageId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Outputs[Salida de columna derivada].Columns[ETLLoad]" />
+                    <inputColumn
+                      refId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Inputs[Entrada de destino de OLE DB].Columns[ETLExecution]"
+                      cachedDataType="i4"
+                      cachedName="ETLExecution"
+                      externalMetadataColumnId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Inputs[Entrada de destino de OLE DB].ExternalColumns[ETLExecution]"
+                      lineageId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Outputs[Salida de columna derivada].Columns[ETLExecution]" />
+                    <inputColumn
+                      refId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Inputs[Entrada de destino de OLE DB].Columns[CategoryID]"
+                      cachedDataType="i4"
+                      cachedName="CategoryID"
+                      externalMetadataColumnId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Inputs[Entrada de destino de OLE DB].ExternalColumns[Categoria_Codigo]"
+                      lineageId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de origen de OLE DB].Columns[CategoryID]" />
+                    <inputColumn
+                      refId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Inputs[Entrada de destino de OLE DB].Columns[CategoryName]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="15"
+                      cachedName="CategoryName"
+                      externalMetadataColumnId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Inputs[Entrada de destino de OLE DB].ExternalColumns[Categoria_Nombre]"
+                      lineageId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de origen de OLE DB].Columns[CategoryName]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Inputs[Entrada de destino de OLE DB].ExternalColumns[ETLLoad]"
+                      dataType="dbTimeStamp"
+                      name="ETLLoad" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Inputs[Entrada de destino de OLE DB].ExternalColumns[ETLExecution]"
+                      dataType="i4"
+                      name="ETLExecution" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Inputs[Entrada de destino de OLE DB].ExternalColumns[Categoria_Codigo]"
+                      dataType="i4"
+                      name="Categoria_Codigo" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Inputs[Entrada de destino de OLE DB].ExternalColumns[Categoria_Nombre]"
+                      codePage="1252"
+                      dataType="str"
+                      length="15"
+                      name="Categoria_Nombre" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Outputs[Salida de error de destino de OLE DB]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Salida de error de destino de OLE DB"
+                  synchronousInputId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Inputs[Entrada de destino de OLE DB]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Outputs[Salida de error de destino de OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Outputs[Salida de error de destino de OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Outputs[Salida de error de destino de OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Outputs[Salida de error de destino de OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DF STAGE CATEGORIA.Paths[Salida de columna derivada]"
+              endId="Package\DF STAGE CATEGORIA\CONTAR CANTIDAD DE FILAS.Inputs[Entrada de Recuento de filas 1]"
+              name="Salida de columna derivada"
+              startId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Outputs[Salida de columna derivada]" />
+            <path
+              refId="Package\DF STAGE CATEGORIA.Paths[Salida de origen de OLE DB]"
+              endId="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS.Inputs[Entrada de columna derivada]"
+              name="Salida de origen de OLE DB"
+              startId="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA.Outputs[Salida de origen de OLE DB]" />
+            <path
+              refId="Package\DF STAGE CATEGORIA.Paths[Salida de Recuento de filas 1]"
+              endId="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA.Inputs[Entrada de destino de OLE DB]"
+              name="Salida de Recuento de filas 1"
+              startId="Package\DF STAGE CATEGORIA\CONTAR CANTIDAD DE FILAS.Outputs[Salida de Recuento de filas 1]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\LIMPIAR STAGE CATEGORIA"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Tarea Ejecutar SQL"
+      DTS:DTSID="{DB96B688-79BE-422E-8429-EE8CF83953F4}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="LIMPIAR STAGE CATEGORIA"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{47083599-BD4C-4B94-902A-BEF50E4EEF77}"
+          SQLTask:SqlStatementSource="TRUNCATE TABLE Stage_Categoria&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\OBTENER ETLEXECUTION_ULTIMO"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Tarea Ejecutar SQL"
+      DTS:DTSID="{F5AFD2AC-9C79-41C7-BDA0-6109539F919A}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="OBTENER ETLEXECUTION_ULTIMO"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{43291C6B-4B17-497A-B178-03F3BD21A690}"
+          SQLTask:SqlStatementSource="SELECT MAX(ETLExecution) FROM [LOAD_NORTHWND].[dbo].[Categories]"
+          SQLTask:ResultType="ResultSetType_SingleRow" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+          <SQLTask:ResultBinding
+            SQLTask:ResultName="0"
+            SQLTask:DtsVariableName="User::ETLExecution_Ultimo" />
+        </SQLTask:SqlTaskData>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción]"
+      DTS:CreationName=""
+      DTS:DTSID="{293966E3-BA19-4CC7-9A4F-C956B33FF515}"
+      DTS:From="Package\LIMPIAR STAGE CATEGORIA"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción"
+      DTS:To="Package\OBTENER ETLEXECUTION_ULTIMO" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{AE531349-FA8C-4646-99F5-757898139C7F}"
+      DTS:From="Package\OBTENER ETLEXECUTION_ULTIMO"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 1"
+      DTS:To="Package\DF STAGE CATEGORIA" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--Esta sección CDATA contiene la información de diseño del paquete. Esta sección incluye información como, por ejemplo, las coordenadas (x,y), el ancho y el alto.-->
+<!--Si edita manualmente esta sección y comete un error, puede eliminarlo. -->
+<!--El paquete podrá cargarse normalmente, pero se perderá la información de diseño anterior y el diseñador reorganizará los elementos automáticamente en la superficie de diseño.-->
+<Objects
+  Version="8">
+  <!--Cada uno de los nodos siguientes contiene propiedades que no afectan al comportamiento en tiempo de ejecución.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="202,42"
+          Id="Package\DF STAGE CATEGORIA"
+          TopLeft="438.974334989859,258.999998198946" />
+        <NodeLayout
+          Size="231,42"
+          Id="Package\LIMPIAR STAGE CATEGORIA"
+          TopLeft="438.461514505057,43.3333330319987" />
+        <NodeLayout
+          Size="267,42"
+          Id="Package\OBTENER ETLEXECUTION_ULTIMO"
+          TopLeft="451.92305223109,167.333332169718" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción]"
+          TopLeft="553.961514505057,85.3333330319987">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="31.4615377260329,81.9999991377193"
+              Start="0,0"
+              End="31.4615377260329,74.4999991377193">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,36.9999995688596" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,36.9999995688596"
+                    Point2="0,40.9999995688596"
+                    Point3="4,40.9999995688596" />
+                  <mssgle:LineSegment
+                    End="27.4615377260329,40.9999995688596" />
+                  <mssgle:CubicBezierSegment
+                    Point1="27.4615377260329,40.9999995688596"
+                    Point2="31.4615377260329,40.9999995688596"
+                    Point3="31.4615377260329,44.9999995688596" />
+                  <mssgle:LineSegment
+                    End="31.4615377260329,74.4999991377193" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 1]"
+          TopLeft="585.42305223109,209.333332169718">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-45.448717241231,49.666666029228"
+              Start="0,0"
+              End="-45.448717241231,42.166666029228">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,20.833333014614" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,20.833333014614"
+                    Point2="0,24.833333014614"
+                    Point3="-4,24.833333014614" />
+                  <mssgle:LineSegment
+                    End="-41.448717241231,24.833333014614" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-41.448717241231,24.833333014614"
+                    Point2="-45.448717241231,24.833333014614"
+                    Point3="-45.448717241231,28.833333014614" />
+                  <mssgle:LineSegment
+                    End="-45.448717241231,42.166666029228" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\DF STAGE CATEGORIA">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="258,42"
+          Id="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA"
+          TopLeft="417.857120026436,339.28571192239" />
+        <NodeLayout
+          Size="253,42"
+          Id="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA"
+          TopLeft="378.333312662112,30.5809521682963" />
+        <NodeLayout
+          Size="192,42"
+          Id="Package\DF STAGE CATEGORIA\AGREGAR COLUMNAS"
+          TopLeft="386.904740765219,123.857141991882" />
+        <NodeLayout
+          Size="227,42"
+          Id="Package\DF STAGE CATEGORIA\CONTAR CANTIDAD DE FILAS"
+          TopLeft="382.142836263493,218.571427047537" />
+        <EdgeLayout
+          Id="Package\DF STAGE CATEGORIA.Paths[Salida de Recuento de filas 1]"
+          TopLeft="495.642836263493,260.571427047537">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="51.214283762943,78.714284874853"
+              Start="0,0"
+              End="51.214283762943,71.214284874853">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,35.3571424374265" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,35.3571424374265"
+                    Point2="0,39.3571424374265"
+                    Point3="4,39.3571424374265" />
+                  <mssgle:LineSegment
+                    End="47.214283762943,39.3571424374265" />
+                  <mssgle:CubicBezierSegment
+                    Point1="47.214283762943,39.3571424374265"
+                    Point2="51.214283762943,39.3571424374265"
+                    Point3="51.214283762943,43.3571424374265" />
+                  <mssgle:LineSegment
+                    End="51.214283762943,71.214284874853" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF STAGE CATEGORIA.Paths[Salida de origen de OLE DB]"
+          TopLeft="504.833312662112,72.5809521682963">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-21.928571896893,51.2761898235857"
+              Start="0,0"
+              End="-21.928571896893,43.7761898235857">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,21.6380949117928" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,21.6380949117928"
+                    Point2="0,25.6380949117928"
+                    Point3="-4,25.6380949117928" />
+                  <mssgle:LineSegment
+                    End="-17.928571896893,25.6380949117928" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-17.928571896893,25.6380949117928"
+                    Point2="-21.928571896893,25.6380949117928"
+                    Point3="-21.928571896893,29.6380949117928" />
+                  <mssgle:LineSegment
+                    End="-21.928571896893,43.7761898235857" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF STAGE CATEGORIA.Paths[Salida de columna derivada]"
+          TopLeft="482.904740765219,165.457141991882">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="12.8380954982743,53.1142850556544"
+              Start="0,0"
+              End="12.8380954982743,45.6142850556544">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,22.5571425278272" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,22.5571425278272"
+                    Point2="0,26.5571425278272"
+                    Point3="4,26.5571425278272" />
+                  <mssgle:LineSegment
+                    End="8.8380954982743,26.5571425278272" />
+                  <mssgle:CubicBezierSegment
+                    Point1="8.8380954982743,26.5571425278272"
+                    Point2="12.8380954982743,26.5571425278272"
+                    Point3="12.8380954982743,30.5571425278272" />
+                  <mssgle:LineSegment
+                    End="12.8380954982743,45.6142850556544" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <DtsEventHandler
+    design-time-name="Package\DF STAGE CATEGORIA.EventHandlers[OnPreExecute]">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="346,42"
+          Id="Package\DF STAGE CATEGORIA.EventHandlers[OnPreExecute]\INSERTAR REGISTROS EN NRORTHWND_METADATA"
+          TopLeft="60,60" />
+        <NodeLayout
+          Size="142,42"
+          Id="Package\DF STAGE CATEGORIA.EventHandlers[OnPreExecute]\OBTENER ID"
+          TopLeft="151.666661658221,175.33333253132" />
+        <EdgeLayout
+          Id="Package\DF STAGE CATEGORIA.EventHandlers[OnPreExecute].PrecedenceConstraints[Restricción]"
+          TopLeft="233.2,101.6">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-10.7333383417791,73.7333325313197"
+              Start="0,0"
+              End="-10.7333383417791,66.2333325313197">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,32.8666662656599" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,32.8666662656599"
+                    Point2="0,36.8666662656599"
+                    Point3="-4,36.8666662656599" />
+                  <mssgle:LineSegment
+                    End="-6.73333834177913,36.8666662656599" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-6.73333834177913,36.8666662656599"
+                    Point2="-10.7333383417791,36.8666662656599"
+                    Point3="-10.7333383417791,40.8666662656599" />
+                  <mssgle:LineSegment
+                    End="-10.7333383417791,66.2333325313197" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </DtsEventHandler>
+  <DtsEventHandler
+    design-time-name="Package\DF STAGE CATEGORIA.EventHandlers[OnPostExecute]">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="354,42"
+          Id="Package\DF STAGE CATEGORIA.EventHandlers[OnPostExecute]\ACTUALIZAR ETLCOUNTROW NORTHWND_METADATA"
+          TopLeft="400.857136883906,143.857140713504" />
+      </GraphLayout>
+    </LayoutInfo>
+  </DtsEventHandler>
+  <PipelineComponentMetadata
+    design-time-name="Package\DF STAGE CATEGORIA\STAGE NORTHWND_ CATEGORIA">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DF STAGE CATEGORIA\LOAD NRORTHWND CATEGORIA">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

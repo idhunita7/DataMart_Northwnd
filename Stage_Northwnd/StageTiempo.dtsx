@@ -1,0 +1,1444 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="1/2/2026 2:51:26 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-O5KCUQI"
+  DTS:CreatorName="DESKTOP-O5KCUQI\javie"
+  DTS:DTSID="{17E54585-3D19-441A-BC00-87E8DB97A973}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1010.2"
+  DTS:LocaleID="3082"
+  DTS:ObjectName="StageTiempo"
+  DTS:PackageType="5"
+  DTS:VersionBuild="8"
+  DTS:VersionGUID="{C6A98285-8BF1-48BD-81A6-5BCE00DC8A76}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[.sa]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{BB6AB98B-0E76-4C45-937C-7BA582C74231}"
+      DTS:ObjectName=".sa">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="User ID=sa;Initial Catalog=LOAD_NORTHWND;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package1-{BB6AB98B-0E76-4C45-937C-7BA582C74231}.sa;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAZEHPk2pjqEKk1ZTburQLqgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACGCZCJ0JD/LiXEiIEd+IGdA9/v9gWLTqn1ksIP2GMclwAAAAAOgAAAAAIAACAAAADiAq0UyiG0ko577Q900JgzU6Iog+Lp1Kxq3+mwsk6hiyAAAACpQ/OMpS8/2d8z0eiT/JZ83Xm/Qc4iwikRzWeZUUObW0AAAADr6LlwBLHN32OXRun6kI//6hF4qCERrEgHyOw53u6BgaUL89H27F2UUIr9quCtf+/Le1jF+22N8HSzOKIYII+K</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[.sa 1]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{6F4E7E4C-3A64-47E3-8378-40093A017614}"
+      DTS:ObjectName=".sa 1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="User ID=sa;Initial Catalog=LOAD_NORTHWND;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package1-{6F4E7E4C-3A64-47E3-8378-40093A017614}.sa 1;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAZEHPk2pjqEKk1ZTburQLqgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACgPeKBQZ9vpcLbptjRx8IsQRakrt8Y4m71S018LqAiKQAAAAAOgAAAAAIAACAAAAA8qgj5VLU1bN5rebSy91POqwGnmlq9HljwRsod8Hx3pSAAAAA34sW+FdY/0ofTzOqlgr/QAt8UyRcDKjW4bPvtp9Ph/EAAAADWuXqavsj/Nrl699mY/9XCti7ujOCDMQXXP15Oe/L5Xew/DSbIUpKa2cuij+qfWL8qFBFGgZ8ZQBjcdASFzTNX</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[.sa 2]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{DC692F45-7209-4A90-9D0C-309788F0B4BA}"
+      DTS:ObjectName=".sa 2">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="User ID=sa;Initial Catalog=LOAD_NORTHWND;Provider=MSOLEDBSQL.1;Application Name=SSIS-Package1-{DC692F45-7209-4A90-9D0C-309788F0B4BA}.sa 2;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAZEHPk2pjqEKk1ZTburQLqgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAADEKfu3DgDr5rtQKcecq34kLmvObJO2LvcapEQQD98RmwAAAAAOgAAAAAIAACAAAABQ/XMsltYZ9EP8nZmfP52Fc8ZV04RW4W6JPbBm34ddjiAAAACckkifCl1OyWmsBfBAbr4qam11uwH0Hatf4McBSWM3qUAAAABkMksVU937i1w2pndzaNPnM9hTvgyYW53CprKKsgKpZ9OsJJ4hW79cL1ekFyW51a3d1KjWuKHnd+y6YKrFML0D</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[DESKTOP-O5KCUQI.NORTHWND_METADATA.sa]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{C6215C28-AF45-40F3-BF42-33E0756539F6}"
+      DTS:ObjectName="DESKTOP-O5KCUQI.NORTHWND_METADATA.sa">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=DESKTOP-O5KCUQI;User ID=sa;Initial Catalog=NORTHWND_METADATA;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Package1-{C6215C28-AF45-40F3-BF42-33E0756539F6}DESKTOP-O5KCUQI.NORTHWND_METADATA.sa;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAZEHPk2pjqEKk1ZTburQLqgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABcNU5eALeNYMueuPVJiU09NK6v3YMIuOg6mGQx6Sr2EwAAAAAOgAAAAAIAACAAAABXPzZRfE8PJMQBwMukL/iz+t5Ek6S6apy5CLKAVIWlmyAAAACFgMZRphFLza5vWvfqTI7XWHcQnjuk7fWdtRdn8ddoUEAAAACbbchineRVde+PUslcN4Pb8rElgcIPW7mgGUTwt62empCu6D6u/CzQusGeX45cLi9dzrWtagw7338UE7m93vdd</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[DESKTOP-O5KCUQI.STAGE_NORTHWND.sa]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{429C470E-4B8F-411B-AEFC-EE45F5602C47}"
+      DTS:ObjectName="DESKTOP-O5KCUQI.STAGE_NORTHWND.sa">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=DESKTOP-O5KCUQI;User ID=sa;Initial Catalog=STAGE_NORTHWND;Provider=MSOLEDBSQL.1;Persist Security Info=True;Application Name=SSIS-Package1-{429C470E-4B8F-411B-AEFC-EE45F5602C47}DESKTOP-O5KCUQI.STAGE_NORTHWND.sa;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAZEHPk2pjqEKk1ZTburQLqgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACunSKhGdcpAMSjOD84p7WXp0ibIUGb5ewp0lg/ibdd4AAAAAAOgAAAAAIAACAAAACbOOZBnokv0G7ka+PKmKt9kmX680vCSj/3sQsdXf3HEyAAAADxT9P3thfvdIE5/Nr/yEZ3jXLp+WXxMXHZnIkxlUpDbEAAAABSNFlCWqOJzsI38NTCBfkLZTjQRXU56bBjbKKzlaqvLWWiAzdOA/48RYobPY9wQ6o60EDxulBrUKePyP1Wkbnc</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{9960E8E1-E58B-4C7F-AFFE-75A6D35960D0}"
+      DTS:IncludeInDebugDump="6789"
+      DTS:Namespace="User"
+      DTS:ObjectName="ETLCountRows">
+      <DTS:VariableValue
+        DTS:DataType="3">0</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{8624EAA4-BF37-452C-90A6-9A56E1B1931D}"
+      DTS:IncludeInDebugDump="6789"
+      DTS:Namespace="User"
+      DTS:ObjectName="ETLExecution">
+      <DTS:VariableValue
+        DTS:DataType="3">0</DTS:VariableValue>
+    </DTS:Variable>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{AFBFC75C-29F5-4414-960B-51858BF50800}"
+      DTS:IncludeInDebugDump="6789"
+      DTS:Namespace="User"
+      DTS:ObjectName="ETLExecution_Ultimo">
+      <DTS:VariableValue
+        DTS:DataType="3">0</DTS:VariableValue>
+    </DTS:Variable>
+  </DTS:Variables>
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\DF STAGE TIEMPO"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Tarea Flujo de datos"
+      DTS:DTSID="{4BD64B62-D2F2-4B89-9F1C-2DB8BC856106}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DF STAGE TIEMPO"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:EventHandlers>
+        <DTS:EventHandler
+          DTS:refId="Package\DF STAGE TIEMPO.EventHandlers[OnPostExecute]"
+          DTS:CreationName="OnPostExecute"
+          DTS:DTSID="{E1EA71A5-11AC-4077-85AC-4F997DB915AB}"
+          DTS:EventID="0"
+          DTS:EventName="OnPostExecute"
+          DTS:LocaleID="-1">
+          <DTS:Variables>
+            <DTS:Variable
+              DTS:CreationName=""
+              DTS:Description="La propiedad de propagación del evento"
+              DTS:DTSID="{38FA15FE-F7C1-4C16-9E4F-097162E3C532}"
+              DTS:IncludeInDebugDump="6789"
+              DTS:Namespace="System"
+              DTS:ObjectName="Propagate">
+              <DTS:VariableValue
+                DTS:DataType="11">-1</DTS:VariableValue>
+            </DTS:Variable>
+          </DTS:Variables>
+          <DTS:Executables>
+            <DTS:Executable
+              DTS:refId="Package\DF STAGE TIEMPO.EventHandlers[OnPostExecute]\ACTUALIZAR ETLCOUNTROW NORTHWND_METADATA"
+              DTS:CreationName="Microsoft.ExecuteSQLTask"
+              DTS:Description="Tarea Ejecutar SQL"
+              DTS:DTSID="{C5039369-5421-44A1-A40D-C4401E1F0178}"
+              DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+              DTS:LocaleID="-1"
+              DTS:ObjectName="ACTUALIZAR ETLCOUNTROW NORTHWND_METADATA"
+              DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+              <DTS:Variables />
+              <DTS:ObjectData>
+                <SQLTask:SqlTaskData
+                  SQLTask:Connection="{C6215C28-AF45-40F3-BF42-33E0756539F6}"
+                  SQLTask:SqlStatementSource="UPDATE ETLExecution&#xA;SET ETLCountRows = ?&#xA;WHERE ID = ?" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+                  <SQLTask:ParameterBinding
+                    SQLTask:ParameterName="0"
+                    SQLTask:DtsVariableName="User::ETLCountRows"
+                    SQLTask:ParameterDirection="Input"
+                    SQLTask:DataType="3"
+                    SQLTask:ParameterSize="-1" />
+                  <SQLTask:ParameterBinding
+                    SQLTask:ParameterName="1"
+                    SQLTask:DtsVariableName="User::ETLExecution"
+                    SQLTask:ParameterDirection="Input"
+                    SQLTask:DataType="3"
+                    SQLTask:ParameterSize="-1" />
+                </SQLTask:SqlTaskData>
+              </DTS:ObjectData>
+            </DTS:Executable>
+          </DTS:Executables>
+        </DTS:EventHandler>
+        <DTS:EventHandler
+          DTS:refId="Package\DF STAGE TIEMPO.EventHandlers[OnPreExecute]"
+          DTS:CreationName="OnPreExecute"
+          DTS:DTSID="{FBE07208-FD03-4219-AE36-45CE5F093565}"
+          DTS:EventID="0"
+          DTS:EventName="OnPreExecute"
+          DTS:LocaleID="-1">
+          <DTS:Variables>
+            <DTS:Variable
+              DTS:CreationName=""
+              DTS:Description="La propiedad de propagación del evento"
+              DTS:DTSID="{9A4059F2-0B0B-40F8-B9E8-34855832D3A2}"
+              DTS:IncludeInDebugDump="6789"
+              DTS:Namespace="System"
+              DTS:ObjectName="Propagate">
+              <DTS:VariableValue
+                DTS:DataType="11">-1</DTS:VariableValue>
+            </DTS:Variable>
+          </DTS:Variables>
+          <DTS:Executables>
+            <DTS:Executable
+              DTS:refId="Package\DF STAGE TIEMPO.EventHandlers[OnPreExecute]\INSERTAR REGISTROS EN NRORTHWND_METADATA"
+              DTS:CreationName="Microsoft.ExecuteSQLTask"
+              DTS:Description="Tarea Ejecutar SQL"
+              DTS:DTSID="{CCAB6285-AA8F-4CFD-BC62-DF7787F047F4}"
+              DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+              DTS:LocaleID="-1"
+              DTS:ObjectName="INSERTAR REGISTROS EN NRORTHWND_METADATA"
+              DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+              <DTS:Variables />
+              <DTS:ObjectData>
+                <SQLTask:SqlTaskData
+                  SQLTask:Connection="{C6215C28-AF45-40F3-BF42-33E0756539F6}"
+                  SQLTask:SqlStatementSource="INSERT INTO ETLExecution(UserName, MachineName, PackageName,ETLLoad)&#xA;   VALUES(?,?,?,GETDATE())" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+                  <SQLTask:ParameterBinding
+                    SQLTask:ParameterName="0"
+                    SQLTask:DtsVariableName="System::UserName"
+                    SQLTask:ParameterDirection="Input"
+                    SQLTask:DataType="130"
+                    SQLTask:ParameterSize="-1" />
+                  <SQLTask:ParameterBinding
+                    SQLTask:ParameterName="1"
+                    SQLTask:DtsVariableName="System::MachineName"
+                    SQLTask:ParameterDirection="Input"
+                    SQLTask:DataType="130"
+                    SQLTask:ParameterSize="-1" />
+                  <SQLTask:ParameterBinding
+                    SQLTask:ParameterName="2"
+                    SQLTask:DtsVariableName="System::PackageName"
+                    SQLTask:ParameterDirection="Input"
+                    SQLTask:DataType="130"
+                    SQLTask:ParameterSize="-1" />
+                </SQLTask:SqlTaskData>
+              </DTS:ObjectData>
+            </DTS:Executable>
+            <DTS:Executable
+              DTS:refId="Package\DF STAGE TIEMPO.EventHandlers[OnPreExecute]\OBTENER ID"
+              DTS:CreationName="Microsoft.ExecuteSQLTask"
+              DTS:Description="Tarea Ejecutar SQL"
+              DTS:DTSID="{58CFDA04-26D9-4372-9A41-C0C1E16DCA4B}"
+              DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+              DTS:LocaleID="-1"
+              DTS:ObjectName="OBTENER ID"
+              DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+              <DTS:Variables />
+              <DTS:ObjectData>
+                <SQLTask:SqlTaskData
+                  SQLTask:Connection="{C6215C28-AF45-40F3-BF42-33E0756539F6}"
+                  SQLTask:SqlStatementSource="SELECT TOP(1) ID FROM ETLExecution&#xA;WHERE PackageName=?&#xA;ORDER BY ID Desc"
+                  SQLTask:ResultType="ResultSetType_SingleRow" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+                  <SQLTask:ResultBinding
+                    SQLTask:ResultName="0"
+                    SQLTask:DtsVariableName="User::ETLExecution" />
+                  <SQLTask:ParameterBinding
+                    SQLTask:ParameterName="0"
+                    SQLTask:DtsVariableName="System::PackageName"
+                    SQLTask:ParameterDirection="Input"
+                    SQLTask:DataType="130"
+                    SQLTask:ParameterSize="-1" />
+                </SQLTask:SqlTaskData>
+              </DTS:ObjectData>
+            </DTS:Executable>
+          </DTS:Executables>
+          <DTS:PrecedenceConstraints>
+            <DTS:PrecedenceConstraint
+              DTS:refId="Package\DF STAGE TIEMPO.EventHandlers[OnPreExecute].PrecedenceConstraints[Restricción]"
+              DTS:CreationName=""
+              DTS:DTSID="{FD21E8B7-5E69-4561-8A64-F217133C3884}"
+              DTS:From="Package\DF STAGE TIEMPO.EventHandlers[OnPreExecute]\INSERTAR REGISTROS EN NRORTHWND_METADATA"
+              DTS:LogicalAnd="True"
+              DTS:ObjectName="Restricción"
+              DTS:To="Package\DF STAGE TIEMPO.EventHandlers[OnPreExecute]\OBTENER ID" />
+          </DTS:PrecedenceConstraints>
+        </DTS:EventHandler>
+      </DTS:EventHandlers>
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Columna derivada;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Todos los derechos reservados; http://www.microsoft.com/sql/support;0"
+              description="Crea nuevos valores de columna aplicando expresiones a las columnas de entrada de la transformación. Crea nuevas columnas o sobrescribe las columnas existentes. Por ejemplo, se concatenan los valores de las columnas 'nombre' y 'apellidos' para crear una columna 'nombre completo'."
+              name="AGREGAR COLUMNAS"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Inputs[Entrada de columna derivada]"
+                  description="Entrada en la transformación Columna derivada"
+                  name="Entrada de columna derivada">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Outputs[Salida de columna derivada]"
+                  description="Salida predeterminada de la transformación Columna derivada"
+                  exclusionGroup="1"
+                  name="Salida de columna derivada"
+                  synchronousInputId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Inputs[Entrada de columna derivada]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Outputs[Salida de columna derivada].Columns[ETLLoad]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Cálculo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Outputs[Salida de columna derivada].Columns[ETLLoad]"
+                      name="ETLLoad"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expresión de columna derivada"
+                          name="Expression">[GETDATE]()</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expresión descriptiva de columna derivada"
+                          expressionType="Notify"
+                          name="FriendlyExpression">GETDATE()</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Outputs[Salida de columna derivada].Columns[ETLExecution]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Cálculo"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Outputs[Salida de columna derivada].Columns[ETLExecution]"
+                      name="ETLExecution"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expresión de columna derivada"
+                          name="Expression">@[User::ETLExecution]</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expresión descriptiva de columna derivada"
+                          expressionType="Notify"
+                          name="FriendlyExpression">@[User::ETLExecution]</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Outputs[Salida de error de columna derivada]"
+                  description="Salida de error de la transformación Columna derivada"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Salida de error de columna derivada"
+                  synchronousInputId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Inputs[Entrada de columna derivada]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Outputs[Salida de error de columna derivada].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Outputs[Salida de error de columna derivada].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Outputs[Salida de error de columna derivada].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Outputs[Salida de error de columna derivada].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF STAGE TIEMPO\CONTAR CANTIDAD DE FILAS"
+              componentClassID="Microsoft.RowCount"
+              contactInfo="Recuento de filas;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Todos los derechos reservados; http://www.microsoft.com/sql/support;0"
+              description="Cuenta las filas a medida que pasan por un flujo de datos. Por ejemplo, se usa el número de filas procesadas para determinar si deben o no realizarse operaciones de limpieza o actualizar el texto de un mensaje de correo electrónico para comunicar el estado de procesamiento."
+              name="CONTAR CANTIDAD DE FILAS">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Especifica la variable que contiene el recuento de filas."
+                  name="VariableName">User::ETLCountRows</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\DF STAGE TIEMPO\CONTAR CANTIDAD DE FILAS.Inputs[Entrada de Recuento de filas 1]"
+                  hasSideEffects="true"
+                  name="Entrada de Recuento de filas 1">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF STAGE TIEMPO\CONTAR CANTIDAD DE FILAS.Outputs[Salida de Recuento de filas 1]"
+                  name="Salida de Recuento de filas 1"
+                  synchronousInputId="Package\DF STAGE TIEMPO\CONTAR CANTIDAD DE FILAS.Inputs[Entrada de Recuento de filas 1]">
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="Origen de OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Todos los derechos reservados; http://www.microsoft.com/sql/support;7"
+              description="Origen de OLE DB"
+              name="LOAD NRORTHWND TIEMPO"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Número de segundos antes de que se agote el tiempo de espera de un comando. Un valor de 0 indica un tiempo de espera infinito."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Especifica el nombre del objeto de base de datos usado para abrir un conjunto de filas."
+                  name="OpenRowset"></property>
+                <property
+                  dataType="System.String"
+                  description="Especifica la variable que contiene el nombre del objeto de base de datos usado para abrir un conjunto de filas."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Comando SQL para ejecutar."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT Distinct(OrderDate),
+		YEAR(OrderDate) AS Anio,
+		DATEPART(QUARTER,OrderDate) as Trimestre,
+		DATEPART(MONTH,OrderDate) as Mes,
+		DATEPART(WEEK,OrderDate) as Semana,
+		DATEPART(DAYOFYEAR,OrderDate) as DiaDeAnio,
+		DATEPART(DAY,OrderDate) as DiaDeMes,
+		DATEPART(WEEKDAY,OrderDate-1) as DiaDeSemana,
+		IIF((DATEPART(WEEKDAY,OrderDate-1)=6 OR DATEPART(WEEKDAY,OrderDate-1)=7),1,0) AS EsFinSemana,
+		IIF((DATEPART(MONTH,OrderDate) = 6 AND DATEPART(DAY,OrderDate) = 29) OR
+			(DATEPART(MONTH,OrderDate) = 7 AND DATEPART(DAY,OrderDate) = 28) OR
+			(DATEPART(MONTH,OrderDate) = 7 AND DATEPART(DAY,OrderDate) = 29) OR
+			(DATEPART(MONTH,OrderDate) = 8 AND DATEPART(DAY,OrderDate) = 30) OR
+			(DATEPART(MONTH,OrderDate) = 10 AND DATEPART(DAY,OrderDate) = 8) OR
+			(DATEPART(MONTH,OrderDate) = 11 AND DATEPART(DAY,OrderDate) = 1) OR
+			(DATEPART(MONTH,OrderDate) = 12 AND DATEPART(DAY,OrderDate) = 8) OR
+			(DATEPART(MONTH,OrderDate) = 12 AND DATEPART(DAY,OrderDate) = 25)
+			,1,0) AS EsFeriado,
+		'1 -&gt; (V) / 0 -&gt; (F)' AS Comentarios,
+		DATEPART(WEEK,OrderDate) as SemanaCalendario,
+		DATEPART(WEEK,OrderDate) as SemanasDelAñoLaborales,
+		IIF(DATEPART(DAYOFYEAR,OrderDate) = 366, 1, 0) AS AñoBisiesto
+FROM [LOAD_NORTHWND].[dbo].Orders
+WHERE ETLExecution = ?</property>
+                <property
+                  dataType="System.String"
+                  description="Variable que contiene el comando SQL para ejecutar."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Especifica la página de códigos de columna para utilizar cuando la información de página de códigos no está disponible en el origen de datos."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Fuerza el uso del valor de la propiedad DefaultCodePage al describir datos de caracteres."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Especifica el modo utilizado para obtener acceso a la base de datos."
+                  name="AccessMode"
+                  typeConverter="AccessMode">2</property>
+                <property
+                  dataType="System.String"
+                  description="Asignaciones entre los parámetros del comando SQL y las variables."
+                  name="ParameterMapping">"Parámetro0:Input",{AFBFC75C-29F5-4414-960B-51858BF50800};</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[.sa]"
+                  connectionManagerRefId="Package.ConnectionManagers[.sa]"
+                  description="La conexión de tiempo de ejecución OLE DB usada para obtener acceso a la base de datos."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB]"
+                  name="Salida de origen de OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[OrderDate]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[OrderDate]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[OrderDate]"
+                      name="OrderDate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[Anio]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[Anio]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[Anio]"
+                      name="Anio"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[Trimestre]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[Trimestre]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[Trimestre]"
+                      name="Trimestre"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[Mes]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[Mes]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[Mes]"
+                      name="Mes"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[Semana]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[Semana]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[Semana]"
+                      name="Semana"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[DiaDeAnio]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[DiaDeAnio]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[DiaDeAnio]"
+                      name="DiaDeAnio"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[DiaDeMes]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[DiaDeMes]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[DiaDeMes]"
+                      name="DiaDeMes"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[DiaDeSemana]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[DiaDeSemana]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[DiaDeSemana]"
+                      name="DiaDeSemana"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[EsFinSemana]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[EsFinSemana]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[EsFinSemana]"
+                      name="EsFinSemana"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[EsFeriado]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[EsFeriado]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[EsFeriado]"
+                      name="EsFeriado"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[Comentarios]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[Comentarios]"
+                      length="19"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[Comentarios]"
+                      name="Comentarios"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[SemanaCalendario]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[SemanaCalendario]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[SemanaCalendario]"
+                      name="SemanaCalendario"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[SemanasDelAñoLaborales]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[SemanasDelAñoLaborales]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[SemanasDelAñoLaborales]"
+                      name="SemanasDelAñoLaborales"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[AñoBisiesto]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[AñoBisiesto]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[AñoBisiesto]"
+                      name="AñoBisiesto"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[OrderDate]"
+                      dataType="dbTimeStamp"
+                      name="OrderDate" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[Anio]"
+                      dataType="i4"
+                      name="Anio" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[Trimestre]"
+                      dataType="i4"
+                      name="Trimestre" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[Mes]"
+                      dataType="i4"
+                      name="Mes" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[Semana]"
+                      dataType="i4"
+                      name="Semana" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[DiaDeAnio]"
+                      dataType="i4"
+                      name="DiaDeAnio" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[DiaDeMes]"
+                      dataType="i4"
+                      name="DiaDeMes" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[DiaDeSemana]"
+                      dataType="i4"
+                      name="DiaDeSemana" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[EsFinSemana]"
+                      dataType="i4"
+                      name="EsFinSemana" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[EsFeriado]"
+                      dataType="i4"
+                      name="EsFeriado" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[Comentarios]"
+                      codePage="1252"
+                      dataType="str"
+                      length="19"
+                      name="Comentarios" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[SemanaCalendario]"
+                      dataType="i4"
+                      name="SemanaCalendario" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[SemanasDelAñoLaborales]"
+                      dataType="i4"
+                      name="SemanasDelAñoLaborales" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].ExternalColumns[AñoBisiesto]"
+                      dataType="i4"
+                      name="AñoBisiesto" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB]"
+                  isErrorOut="true"
+                  name="Salida de error de origen de OLE DB">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[OrderDate]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[OrderDate]"
+                      name="OrderDate" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[Anio]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[Anio]"
+                      name="Anio" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[Trimestre]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[Trimestre]"
+                      name="Trimestre" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[Mes]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[Mes]"
+                      name="Mes" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[Semana]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[Semana]"
+                      name="Semana" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[DiaDeAnio]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[DiaDeAnio]"
+                      name="DiaDeAnio" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[DiaDeMes]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[DiaDeMes]"
+                      name="DiaDeMes" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[DiaDeSemana]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[DiaDeSemana]"
+                      name="DiaDeSemana" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[EsFinSemana]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[EsFinSemana]"
+                      name="EsFinSemana" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[EsFeriado]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[EsFeriado]"
+                      name="EsFeriado" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[Comentarios]"
+                      codePage="1252"
+                      dataType="str"
+                      length="19"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[Comentarios]"
+                      name="Comentarios" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[SemanaCalendario]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[SemanaCalendario]"
+                      name="SemanaCalendario" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[SemanasDelAñoLaborales]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[SemanasDelAñoLaborales]"
+                      name="SemanasDelAñoLaborales" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[AñoBisiesto]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[AñoBisiesto]"
+                      name="AñoBisiesto" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de error de origen de OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="Destino de OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Todos los derechos reservados; http://www.microsoft.com/sql/support;4"
+              description="Destino de OLE DB"
+              name="STAGE NORTHWND_TIEMPO"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Número de segundos antes de que se agote el tiempo de espera de un comando. Un valor de 0 indica un tiempo de espera infinito."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Especifica el nombre del objeto de base de datos usado para abrir un conjunto de filas."
+                  name="OpenRowset">[dbo].[Stage_Tiempo]</property>
+                <property
+                  dataType="System.String"
+                  description="Especifica la variable que contiene el nombre del objeto de base de datos usado para abrir un conjunto de filas."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Comando SQL para ejecutar."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Especifica la página de códigos de columna para utilizar cuando la información de página de códigos no está disponible en el origen de datos."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Fuerza el uso del valor de la propiedad DefaultCodePage al describir datos de caracteres."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Especifica el modo utilizado para obtener acceso a la base de datos."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indica si los valores proporcionados para columnas de identidad se van a copiar al destino. Si es False, los valores de las columnas de identidad se generan automáticamente en el destino. Solo se aplica si está activada la carga rápida."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indica si las columnas que contienen NULL tendrán NULL insertado en el destino. Si es False, las columnas que contienen NULL tendrán sus valores predeterminados insertados en el destino. Solo se aplica si está activada la carga rápida."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Especifica opciones para usar con la carga rápida. Solo se aplica si está activada la carga rápida."
+                  name="FastLoadOptions"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Especifica cuándo se emiten confirmaciones durante la inserción de datos. El valor 0 especifica que se emitirá una confirmación al final de la inserción de datos. Solo se aplica si está activada la carga rápida."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[DESKTOP-O5KCUQI.STAGE_NORTHWND.sa]"
+                  connectionManagerRefId="Package.ConnectionManagers[DESKTOP-O5KCUQI.STAGE_NORTHWND.sa]"
+                  description="La conexión de tiempo de ejecución OLE DB usada para obtener acceso a la base de datos."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB]"
+                  errorOrTruncationOperation="Insertar"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="Entrada de destino de OLE DB">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[ETLLoad]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="ETLLoad"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[ETLLoad]"
+                      lineageId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Outputs[Salida de columna derivada].Columns[ETLLoad]" />
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[ETLExecution]"
+                      cachedDataType="i4"
+                      cachedName="ETLExecution"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[ETLExecution]"
+                      lineageId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Outputs[Salida de columna derivada].Columns[ETLExecution]" />
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[OrderDate]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="OrderDate"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_FechaActual]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[OrderDate]" />
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[Anio]"
+                      cachedDataType="i4"
+                      cachedName="Anio"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_Anio]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[Anio]" />
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[Trimestre]"
+                      cachedDataType="i4"
+                      cachedName="Trimestre"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_Trimestre]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[Trimestre]" />
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[Mes]"
+                      cachedDataType="i4"
+                      cachedName="Mes"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_Mes]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[Mes]" />
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[Semana]"
+                      cachedDataType="i4"
+                      cachedName="Semana"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_Semana]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[Semana]" />
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[DiaDeAnio]"
+                      cachedDataType="i4"
+                      cachedName="DiaDeAnio"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_DiaDeAnio]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[DiaDeAnio]" />
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[DiaDeMes]"
+                      cachedDataType="i4"
+                      cachedName="DiaDeMes"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_DiaDeMes]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[DiaDeMes]" />
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[DiaDeSemana]"
+                      cachedDataType="i4"
+                      cachedName="DiaDeSemana"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_DiaDeSemana]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[DiaDeSemana]" />
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[EsFinSemana]"
+                      cachedDataType="i4"
+                      cachedName="EsFinSemana"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_EsFinSemana]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[EsFinSemana]" />
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[EsFeriado]"
+                      cachedDataType="i4"
+                      cachedName="EsFeriado"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_EsFeriado]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[EsFeriado]" />
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[Comentarios]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="19"
+                      cachedName="Comentarios"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_Comentarios]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[Comentarios]" />
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[SemanaCalendario]"
+                      cachedDataType="i4"
+                      cachedName="SemanaCalendario"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_SemanaCalendario]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[SemanaCalendario]" />
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[SemanasDelAñoLaborales]"
+                      cachedDataType="i4"
+                      cachedName="SemanasDelAñoLaborales"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_SemanasDelAñoLaborales]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[SemanasDelAñoLaborales]" />
+                    <inputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].Columns[AñoBisiesto]"
+                      cachedDataType="i4"
+                      cachedName="AñoBisiesto"
+                      externalMetadataColumnId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_AñoBisiesto]"
+                      lineageId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB].Columns[AñoBisiesto]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[ETLLoad]"
+                      dataType="dbTimeStamp"
+                      name="ETLLoad" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[ETLExecution]"
+                      dataType="i4"
+                      name="ETLExecution" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_Skey]"
+                      dataType="i4"
+                      name="Tiempo_Skey" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_FechaActual]"
+                      dataType="dbTimeStamp"
+                      name="Tiempo_FechaActual" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_Anio]"
+                      dataType="i4"
+                      name="Tiempo_Anio" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_Trimestre]"
+                      dataType="i4"
+                      name="Tiempo_Trimestre" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_Mes]"
+                      dataType="i4"
+                      name="Tiempo_Mes" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_Semana]"
+                      dataType="i4"
+                      name="Tiempo_Semana" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_DiaDeAnio]"
+                      dataType="i4"
+                      name="Tiempo_DiaDeAnio" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_DiaDeMes]"
+                      dataType="i4"
+                      name="Tiempo_DiaDeMes" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_DiaDeSemana]"
+                      dataType="i4"
+                      name="Tiempo_DiaDeSemana" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_EsFinSemana]"
+                      dataType="i4"
+                      name="Tiempo_EsFinSemana" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_EsFeriado]"
+                      dataType="i4"
+                      name="Tiempo_EsFeriado" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_Comentarios]"
+                      codePage="1252"
+                      dataType="str"
+                      length="20"
+                      name="Tiempo_Comentarios" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_SemanaCalendario]"
+                      dataType="i4"
+                      name="Tiempo_SemanaCalendario" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_SemanasDelAñoLaborales]"
+                      dataType="i4"
+                      name="Tiempo_SemanasDelAñoLaborales" />
+                    <externalMetadataColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB].ExternalColumns[Tiempo_AñoBisiesto]"
+                      dataType="ui1"
+                      name="Tiempo_AñoBisiesto" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Outputs[Salida de error de destino de OLE DB]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Salida de error de destino de OLE DB"
+                  synchronousInputId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Outputs[Salida de error de destino de OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Outputs[Salida de error de destino de OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Outputs[Salida de error de destino de OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Outputs[Salida de error de destino de OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DF STAGE TIEMPO.Paths[Salida de columna derivada]"
+              endId="Package\DF STAGE TIEMPO\CONTAR CANTIDAD DE FILAS.Inputs[Entrada de Recuento de filas 1]"
+              name="Salida de columna derivada"
+              startId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Outputs[Salida de columna derivada]" />
+            <path
+              refId="Package\DF STAGE TIEMPO.Paths[Salida de origen de OLE DB]"
+              endId="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS.Inputs[Entrada de columna derivada]"
+              name="Salida de origen de OLE DB"
+              startId="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO.Outputs[Salida de origen de OLE DB]" />
+            <path
+              refId="Package\DF STAGE TIEMPO.Paths[Salida de Recuento de filas 1]"
+              endId="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO.Inputs[Entrada de destino de OLE DB]"
+              name="Salida de Recuento de filas 1"
+              startId="Package\DF STAGE TIEMPO\CONTAR CANTIDAD DE FILAS.Outputs[Salida de Recuento de filas 1]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\LIMPIAR STAGE TIEMPO"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Tarea Ejecutar SQL"
+      DTS:DTSID="{5E46A262-89F3-4317-B4E0-37E6FA4F5314}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="LIMPIAR STAGE TIEMPO"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{429C470E-4B8F-411B-AEFC-EE45F5602C47}"
+          SQLTask:SqlStatementSource="TRUNCATE TABLE Stage_Tiempo&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\OBTENER ETLEXECUTION_ULTIMO"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Tarea Ejecutar SQL"
+      DTS:DTSID="{DC040C2A-4F98-4D24-8AB1-55627EAFDA3B}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="OBTENER ETLEXECUTION_ULTIMO"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{DC692F45-7209-4A90-9D0C-309788F0B4BA}"
+          SQLTask:SqlStatementSource="SELECT MAX(ETLExecution) FROM [LOAD_NORTHWND].[dbo].[Orders]"
+          SQLTask:ResultType="ResultSetType_SingleRow" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+          <SQLTask:ResultBinding
+            SQLTask:ResultName="0"
+            SQLTask:DtsVariableName="User::ETLExecution_Ultimo" />
+        </SQLTask:SqlTaskData>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción]"
+      DTS:CreationName=""
+      DTS:DTSID="{1F41EE66-EE9B-41AA-A9CA-0984B798A73C}"
+      DTS:From="Package\LIMPIAR STAGE TIEMPO"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción"
+      DTS:To="Package\OBTENER ETLEXECUTION_ULTIMO" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{18A71AB0-A97F-4522-B5E3-51A771AB7439}"
+      DTS:From="Package\OBTENER ETLEXECUTION_ULTIMO"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 1"
+      DTS:To="Package\DF STAGE TIEMPO" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--Esta sección CDATA contiene la información de diseño del paquete. Esta sección incluye información como, por ejemplo, las coordenadas (x,y), el ancho y el alto.-->
+<!--Si edita manualmente esta sección y comete un error, puede eliminarlo. -->
+<!--El paquete podrá cargarse normalmente, pero se perderá la información de diseño anterior y el diseñador reorganizará los elementos automáticamente en la superficie de diseño.-->
+<Objects
+  Version="8">
+  <!--Cada uno de los nodos siguientes contiene propiedades que no afectan al comportamiento en tiempo de ejecución.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="179,42"
+          Id="Package\DF STAGE TIEMPO"
+          TopLeft="438.974334989859,258.999998198946" />
+        <NodeLayout
+          Size="208,42"
+          Id="Package\LIMPIAR STAGE TIEMPO"
+          TopLeft="438.461514505057,43.3333330319987" />
+        <NodeLayout
+          Size="267,42"
+          Id="Package\OBTENER ETLEXECUTION_ULTIMO"
+          TopLeft="451.92305223109,167.333332169718" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción]"
+          TopLeft="542.461514505057,85.3333330319987">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="42.9615377260329,81.9999991377193"
+              Start="0,0"
+              End="42.9615377260329,74.4999991377193">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,36.9999995688596" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,36.9999995688596"
+                    Point2="0,40.9999995688596"
+                    Point3="4,40.9999995688596" />
+                  <mssgle:LineSegment
+                    End="38.9615377260329,40.9999995688596" />
+                  <mssgle:CubicBezierSegment
+                    Point1="38.9615377260329,40.9999995688596"
+                    Point2="42.9615377260329,40.9999995688596"
+                    Point3="42.9615377260329,44.9999995688596" />
+                  <mssgle:LineSegment
+                    End="42.9615377260329,74.4999991377193" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 1]"
+          TopLeft="585.42305223109,209.333332169718">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-56.948717241231,49.666666029228"
+              Start="0,0"
+              End="-56.948717241231,42.166666029228">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,20.833333014614" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,20.833333014614"
+                    Point2="0,24.833333014614"
+                    Point3="-4,24.833333014614" />
+                  <mssgle:LineSegment
+                    End="-52.948717241231,24.833333014614" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-52.948717241231,24.833333014614"
+                    Point2="-56.948717241231,24.833333014614"
+                    Point3="-56.948717241231,28.833333014614" />
+                  <mssgle:LineSegment
+                    End="-56.948717241231,42.166666029228" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\DF STAGE TIEMPO">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="230,42"
+          Id="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO"
+          TopLeft="378.333312662112,30.5809521682963" />
+        <NodeLayout
+          Size="192,42"
+          Id="Package\DF STAGE TIEMPO\AGREGAR COLUMNAS"
+          TopLeft="386.904740765219,123.857141991882" />
+        <NodeLayout
+          Size="233,42"
+          Id="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO"
+          TopLeft="417.857120026436,339.28571192239" />
+        <NodeLayout
+          Size="227,42"
+          Id="Package\DF STAGE TIEMPO\CONTAR CANTIDAD DE FILAS"
+          TopLeft="382.142836263493,218.571427047537" />
+        <EdgeLayout
+          Id="Package\DF STAGE TIEMPO.Paths[Salida de Recuento de filas 1]"
+          TopLeft="495.642836263493,260.571427047537">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="38.714283762943,78.714284874853"
+              Start="0,0"
+              End="38.714283762943,71.214284874853">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,35.3571424374265" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,35.3571424374265"
+                    Point2="0,39.3571424374265"
+                    Point3="4,39.3571424374265" />
+                  <mssgle:LineSegment
+                    End="34.714283762943,39.3571424374265" />
+                  <mssgle:CubicBezierSegment
+                    Point1="34.714283762943,39.3571424374265"
+                    Point2="38.714283762943,39.3571424374265"
+                    Point3="38.714283762943,43.3571424374265" />
+                  <mssgle:LineSegment
+                    End="38.714283762943,71.214284874853" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF STAGE TIEMPO.Paths[Salida de origen de OLE DB]"
+          TopLeft="493.333312662112,72.5809521682963">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-10.428571896893,51.2761898235857"
+              Start="0,0"
+              End="-10.428571896893,43.7761898235857">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,21.6380949117928" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,21.6380949117928"
+                    Point2="0,25.6380949117928"
+                    Point3="-4,25.6380949117928" />
+                  <mssgle:LineSegment
+                    End="-6.428571896893,25.6380949117928" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-6.428571896893,25.6380949117928"
+                    Point2="-10.428571896893,25.6380949117928"
+                    Point3="-10.428571896893,29.6380949117928" />
+                  <mssgle:LineSegment
+                    End="-10.428571896893,43.7761898235857" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF STAGE TIEMPO.Paths[Salida de columna derivada]"
+          TopLeft="482.904740765219,165.457141991882">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="12.8380954982743,53.1142850556544"
+              Start="0,0"
+              End="12.8380954982743,45.6142850556544">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,22.5571425278272" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,22.5571425278272"
+                    Point2="0,26.5571425278272"
+                    Point3="4,26.5571425278272" />
+                  <mssgle:LineSegment
+                    End="8.8380954982743,26.5571425278272" />
+                  <mssgle:CubicBezierSegment
+                    Point1="8.8380954982743,26.5571425278272"
+                    Point2="12.8380954982743,26.5571425278272"
+                    Point3="12.8380954982743,30.5571425278272" />
+                  <mssgle:LineSegment
+                    End="12.8380954982743,45.6142850556544" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <DtsEventHandler
+    design-time-name="Package\DF STAGE TIEMPO.EventHandlers[OnPreExecute]">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="346,42"
+          Id="Package\DF STAGE TIEMPO.EventHandlers[OnPreExecute]\INSERTAR REGISTROS EN NRORTHWND_METADATA"
+          TopLeft="60,60" />
+        <NodeLayout
+          Size="142,42"
+          Id="Package\DF STAGE TIEMPO.EventHandlers[OnPreExecute]\OBTENER ID"
+          TopLeft="151.666661658221,175.33333253132" />
+        <EdgeLayout
+          Id="Package\DF STAGE TIEMPO.EventHandlers[OnPreExecute].PrecedenceConstraints[Restricción]"
+          TopLeft="233.2,101.6">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-10.7333383417791,73.7333325313197"
+              Start="0,0"
+              End="-10.7333383417791,66.2333325313197">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,32.8666662656599" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,32.8666662656599"
+                    Point2="0,36.8666662656599"
+                    Point3="-4,36.8666662656599" />
+                  <mssgle:LineSegment
+                    End="-6.73333834177913,36.8666662656599" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-6.73333834177913,36.8666662656599"
+                    Point2="-10.7333383417791,36.8666662656599"
+                    Point3="-10.7333383417791,40.8666662656599" />
+                  <mssgle:LineSegment
+                    End="-10.7333383417791,66.2333325313197" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </DtsEventHandler>
+  <DtsEventHandler
+    design-time-name="Package\DF STAGE TIEMPO.EventHandlers[OnPostExecute]">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="354,42"
+          Id="Package\DF STAGE TIEMPO.EventHandlers[OnPostExecute]\ACTUALIZAR ETLCOUNTROW NORTHWND_METADATA"
+          TopLeft="400.857136883906,143.857140713504" />
+      </GraphLayout>
+    </LayoutInfo>
+  </DtsEventHandler>
+  <PipelineComponentMetadata
+    design-time-name="Package\DF STAGE TIEMPO\LOAD NRORTHWND TIEMPO">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DF STAGE TIEMPO\STAGE NORTHWND_TIEMPO">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
